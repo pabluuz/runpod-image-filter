@@ -1,0 +1,8 @@
+runpod==1.7.13
+torch
+torchvision
+transformers
+pillow
+requests
+hf_xet
+safetensors
